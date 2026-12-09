@@ -89,3 +89,5 @@ uvicorn app:app --reload
 
 ## Datos y uso responsable 
 Dataset público (*Garbage Classification V2*, Kaggle), sin datos personales. No se guardan las imágenes enviadas a la API.
+
+Prueba de despliegue automático en Render.
