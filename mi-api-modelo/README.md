@@ -87,5 +87,5 @@ uvicorn app:app --reload
 5. **Environment:** variable `PYTHON_VERSION` = `3.11.9`
 6. *Auto-Deploy* activado: cada cambio en `main` publica una nueva versión.
 
-## Datos y uso responsable
+## Datos y uso responsable 
 Dataset público (*Garbage Classification V2*, Kaggle), sin datos personales. No se guardan las imágenes enviadas a la API.
